@@ -1,0 +1,266 @@
+/* ==================================================
+   Smart Food Ordering System - Main Stylesheet
+================================================== */
+
+body {
+    background: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   Navbar
+================================================== */
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.85);
+    transition: 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #ffffff;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ==================================================
+   Glassmorphism Cards
+================================================== */
+
+.glass-card {
+    background: rgba(255,255,255,0.20);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+}
+
+/* ==================================================
+   Cards
+================================================== */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card {
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ==================================================
+   Buttons
+================================================== */
+
+.btn-primary {
+    background: #6c63ff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #5a52d5;
+}
+
+.btn-success,
+.btn-danger,
+.btn-warning,
+.btn-info {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ==================================================
+   Sidebar
+================================================== */
+
+.sidebar {
+    background: rgba(255,255,255,0.90);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.sidebar .nav-link {
+    color: #333;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+    background: #6c63ff;
+    color: #ffffff;
+}
+
+.sidebar .nav-link.active {
+    background: #6c63ff;
+    color: #ffffff;
+}
+
+/* ==================================================
+   Tables
+================================================== */
+
+.table {
+    background: #ffffff;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+}
+
+.table-responsive {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ==================================================
+   Food Cards
+================================================== */
+
+.card-img-top {
+    object-fit: cover;
+    height: 220px;
+}
+
+.food-card {
+    overflow: hidden;
+}
+
+.food-card img {
+    transition: 0.3s ease;
+}
+
+.food-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ==================================================
+   Profile Images
+================================================== */
+
+.profile-image,
+.rounded-circle {
+    object-fit: cover;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ==================================================
+   Forms
+================================================== */
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 0.2rem rgba(108,99,255,0.15);
+}
+
+/* ==================================================
+   Alerts
+================================================== */
+
+.alert {
+    border-radius: 12px;
+}
+
+/* ==================================================
+   Badges
+================================================== */
+
+.badge {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+}
+
+/* ==================================================
+   Images
+================================================== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==================================================
+   Footer
+================================================== */
+
+footer {
+    margin-top: 40px;
+}
+
+/* ==================================================
+   Scrollbar
+================================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6c63ff;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5a52d5;
+}
+
+/* ==================================================
+   Mobile Responsive
+================================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        margin-bottom: 20px;
+    }
+
+    .card-img-top {
+        height: 180px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .table-responsive {
+        font-size: 14px;
+    }
+}
